@@ -17,7 +17,7 @@
 
 ### 👨‍💻 Sobre mim
 
-* 🎓 Técnico em Informática para Internet — Etec de Santa Fé do Sul *(ajuste se já concluído)*
+* 🎓 Técnico em Informática para Internet — Etec de Santa Fé do Sul
 * 💻 Experiência com **Java, Spring Boot e APIs REST**, com foco em **Qualidade de Software (QA)** e confiabilidade de sistemas
 * 📊 Atuação na **Coditech** unindo desenvolvimento back-end, investigação de falhas, gestão de projetos e pessoas e relacionamento com clientes
 * 🔐 Interesse em **arquitetura de software, testes e segurança de aplicações**
